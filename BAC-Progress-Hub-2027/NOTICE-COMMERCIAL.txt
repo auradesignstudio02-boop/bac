@@ -1,0 +1,37 @@
+BAC Progress Hub 2027 — Commercial distribution notice
+============================================================
+
+Arabic:
+حقوق تطبيق BAC Progress Hub وتجميع المحتوى محفوظة لمالك المشروع/الناشر.
+هذه الحزمة مُعدّة للتوزيع التجاري من قِبل المالك أو بترخيص منه، ولا تمنح
+المشتري حقوق إعادة التوزيع أو إعادة البيع إلا بموجب اتفاقية منفصلة.
+
+قبل البيع أو التوزيع التجاري، أضف إلى الحزمة:
+- اتفاقية المستخدم النهائي (EULA) الخاصة بك.
+- شروط الدعم والاسترداد.
+- سياسة الخصوصية (التطبيق محلي ولا يجمع بيانات، لكن سياسة المتجر قد تتطلب نصًا).
+- اسم الشركة/الناشر وبيانات التواصل.
+
+المكوّنات الخارجية (React، React Router، Lucide، الخطوط) تخضع لتراخيصها
+الموضحة في مجلد licenses/ وTHIRD-PARTY-NOTICES.txt. لا تحذف ملفات
+التراخيص عند إعادة التوزيع.
+
+English:
+The BAC Progress Hub application and its curriculum compilation are the
+property of the project owner/publisher. This package is prepared for
+commercial distribution by the owner or under the owner's authorization.
+Purchase of this package does not grant resale or redistribution rights
+unless a separate agreement says so.
+
+Before selling or distributing commercially, add:
+- Your end-user license agreement (EULA).
+- Support and refund terms.
+- Privacy policy (the app is local and collects no data, but stores may
+  still require a policy).
+- Company/publisher name and contact details.
+
+Third-party components remain under their respective licenses in the
+licenses/ folder and THIRD-PARTY-NOTICES.txt. Do not remove those files
+when redistributing.
+
+No API keys, credentials, or secrets are included in this package.

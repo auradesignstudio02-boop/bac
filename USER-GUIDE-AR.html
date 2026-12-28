@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>دليل استخدام BAC Progress Hub 2027</title>
+    <style>
+      :root {
+        --violet: #8b5cf6;
+        --blue: #3b82f6;
+        --turquoise: #14b8a6;
+        --coral: #fb7185;
+        --ink: #17132b;
+        --muted: #5f5878;
+        --line: #e7e2f3;
+        --surface: #ffffff;
+        --bg: #f6f3fc;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.9;
+      }
+      .page { max-width: 940px; margin: 0 auto; padding: 28px 18px 60px; }
+      .hero {
+        position: relative;
+        overflow: hidden;
+        border-radius: 26px;
+        padding: 28px;
+        color: #fff;
+        background: linear-gradient(135deg, #7c3aed, #2563eb 55%, #0d9488);
+        display: flex;
+        gap: 18px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .hero img { width: 76px; height: 76px; border-radius: 20px; background: rgba(255,255,255,.18); padding: 8px; }
+      .hero h1 { margin: 0 0 4px; font-size: clamp(22px, 4vw, 32px); }
+      .hero p { margin: 0; opacity: .92; font-size: 14px; }
+      .badge { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.18); font-size: 12px; }
+      .toc {
+        margin: 18px 0 22px;
+        padding: 14px 18px;
+        border-radius: 18px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        columns: 2;
+        column-gap: 26px;
+        font-size: 13.5px;
+      }
+      .toc a { color: #4c1d95; text-decoration: none; display: block; padding: 3px 0; }
+      .toc a:hover { text-decoration: underline; }
+      section {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        padding: 22px;
+        margin-bottom: 16px;
+        box-shadow: 0 12px 28px -24px #2e1065;
+      }
+      h2 { margin: 0 0 10px; font-size: 20px; color: #4c1d95; display: flex; align-items: center; gap: 8px; }
+      h2::before { content: ''; width: 4px; height: 18px; border-radius: 99px; background: linear-gradient(#7c3aed, #0d9488); }
+      h3 { margin: 16px 0 6px; font-size: 15px; color: #312e81; }
+      p, li { font-size: 14px; color: #2f2a45; }
+      ol, ul { padding-inline-start: 22px; margin: 6px 0; }
+      li { margin: 4px 0; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+      .card { border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: #fbfaff; }
+      .card strong { display: block; margin-bottom: 4px; color: #4c1d95; }
+      .note { border-inline-start: 4px solid var(--violet); background: #f5f1ff; padding: 10px 14px; border-radius: 10px; font-size: 13.5px; }
+      .warn { border-inline-start: 4px solid var(--coral); background: #fff1f3; padding: 10px 14px; border-radius: 10px; font-size: 13.5px; }
+      .ok { border-inline-start: 4px solid var(--turquoise); background: #edfdfa; padding: 10px 14px; border-radius: 10px; font-size: 13.5px; }
+      img.shot { width: 100%; border-radius: 14px; border: 1px solid var(--line); margin-top: 10px; }
+      code, kbd {
+        background: #f1edf9;
+        border: 1px solid #e3ddf1;
+        border-radius: 6px;
+        padding: 2px 6px;
+        font-family: Consolas, monospace;
+        font-size: 12px;
+        direction: ltr;
+        display: inline-block;
+      }
+      table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+      th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: start; vertical-align: top; }
+      th { background: #f6f2ff; color: #4c1d95; }
+      footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 22px; }
+      @media print {
+        body { background: #fff; }
+        .page { max-width: none; padding: 0; }
+        section { break-inside: avoid; box-shadow: none; }
+        .toc { display: none; }
+        .hero { color: #111; background: #eee; }
+      }
+      @media (max-width: 620px) { .toc { columns: 1; } .hero { padding: 20px; } }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <img src="assets/app-icon.svg" alt="أيقونة التطبيق" />
+        <div>
+          <h1>BAC Progress Hub 2027</h1>
+          <p>دليل الاستخدام العربي — منصة متابعة التحضير للبكالوريا الجزائرية</p>
+          <span class="badge">إصدار 2027.1 · يعمل دون إنترنت</span>
+        </div>
+      </header>
+
+      <nav class="toc">
+        <a href="#open">1. فتح التطبيق</a>
+        <a href="#branch">2. اختيار الشعبة</a>
+        <a href="#dashboard">3. لوحة التقدّم</a>
+        <a href="#lessons">4. الدروس والمهام</a>
+        <a href="#exercises">5. التمارين</a>
+        <a href="#revision">6. المراجعة والمؤقت</a>
+        <a href="#settings">7. الإعدادات والنسخ الاحتياطي</a>
+        <a href="#admin">8. لوحة الإدارة</a>
+        <a href="#data">9. حماية البيانات</a>
+        <a href="#faq">10. أسئلة وحلول</a>
+      </nav>
+
+      <section id="open">
+        <h2>1. فتح التطبيق</h2>
+        <ol>
+          <li>استخرج ملف ZIP كاملًا إلى مجلد محلي (مثل <code>C:\BAC-Progress-Hub-2027</code>).</li>
+          <li>انقر مزدوجًا على <code>START-HERE.bat</code>، أو افتح <code>BAC-Progress-Hub.html</code>.</li>
+          <li>استخدم Chrome أو Edge أو Firefox حديثًا. لا يلزم تثبيت أو إنترنت.</li>
+        </ol>
+        <div class="ok">
+          التطبيق ملف HTML واحد مكتفٍ ذاتيًا: الخطوط والأنماط والبرمجة والأيقونة مدمجة. لا تحذف الملفات المجاورة إن أردت الوصول إلى الدليل والتراخيص، لكن التطبيق نفسه يعمل منفردًا.
+        </div>
+        <p class="note">
+          إن ظهرت صفحة بيضاء: افتح خصائص الملف وأزل «حظر» (Unblock)، أو استخدم متصفحًا أحدث، أو انقل المجلد إلى مسار محلي قصير.
+        </p>
+      </section>
+
+      <section id="branch">
+        <h2>2. اختيار الشعبة (مرة واحدة)</h2>
+        <ol>
+          <li>افتح <strong>الإعدادات</strong> من الشريط الجانبي.</li>
+          <li>في «الشعبة الدراسية» اختر شعبتك: علوم تجريبية، رياضيات، تقني رياضي (تخصص)، تسيير واقتصاد، لغات أجنبية (لغة)، آداب وفلسفة، فنون.</li>
+          <li>يُحفظ الاختيار، وتُعرض مواد الشعبة ووحداتها ودروسها تلقائيًا.</li>
+        </ol>
+        <p class="warn">
+          تغيير الشعبة لا يحذف تقدّم الشعب الأخرى؛ لكنه يعرض بيانات الشعبة المختارة فقط. يمكنك العودة إليها متى شئت.
+        </p>
+      </section>
+
+      <section id="dashboard">
+        <h2>3. لوحة التقدّم</h2>
+        <p>تعرض اللوحة: العدّ التنازلي للبكالوريا، حلقات التقدّم والتحكّم والتمارين والانتظام، بطاقات أداء المواد، التوصيات الذكية، المخطط الأسبوعي، تتبّع الوحدات والتمارين، والمراجعات القادمة.</p>
+        <img class="shot" src="assets/guide-dashboard.jpg" alt="لقطة من لوحة التقدّم" />
+        <div class="grid">
+          <div class="card"><strong>التوصيات</strong>مرتبة حسب الأولوية: مادة متأخرة، فجوة فهم، دروس قديمة المراجعة، هدف مادة، جلسة قادمة.</div>
+          <div class="card"><strong>الألوان</strong>المرجاني/الكهرماني يحتاج تدخّلًا، التركوازي قوي، الأزرق متوازن.</div>
+          <div class="card"><strong>الاختصارات</strong><kbd>Ctrl</kbd> + <kbd>K</kbd> لفتح البحث السريع، و<kbd>Esc</kbd> للإغلاق.</div>
+        </div>
+      </section>
+
+      <section id="lessons">
+        <h2>4. الدروس والمهام</h2>
+        <p>الدروس منظّمة حسب <strong>المادة ← الوحدة</strong> داخل أقسام قابلة للطي، ولكل درس بطاقة مستقلة.</p>
+        <img class="shot" src="assets/guide-lessons.jpg" alt="لقطة من قائمة الدروس" />
+        <h3>كتابة درس منظم</h3>
+        <ol>
+          <li>اضغط <strong>درس جديد</strong> أو أيقونة التعديل.</li>
+          <li>املأ الأقسام: المعلومات الأساسية، محتوى الدرس (أهداف/ملخص/مصادر)، المهام والتمارين، التقييم والمراجعة.</li>
+          <li>أضف مهامًا قصيرة؛ علّمها بـ ✓ عند إنجازها. كل حقل في صف مستقل.</li>
+          <li>اضغط حفظ. الحالة والفهم والمراجعات تُحدّث مؤشرات التقدّم تلقائيًا.</li>
+        </ol>
+        <div class="note">
+          «مستوى الفهم» من 1 إلى 5 يقود نسبة التحكّم. «التمارين المخطّطة» و«جولات المراجعة» يؤثران في تقدّم الدرس.
+        </div>
+      </section>
+
+      <section id="exercises">
+        <h2>5. التمارين</h2>
+        <p>سجّل حالة كل تمرين: <strong>تم الحل</strong>، <strong>يحتاج تثبيتًا</strong>، أو <strong>لم يُنجز</strong>. يمكن إضافة المحاولات ووقت التدريب من نافذة التعديل. تظهر الإحصاءات في لوحة التقدّم.</p>
+        <ul>
+          <li>صفّ حسب المادة، الحالة، الصعوبة، أو ابحث بالاسم.</li>
+          <li>التمارين مرتبطة بالدروس والوحدات، وتُحتسب في تقدّم الدرس.</li>
+        </ul>
+      </section>
+
+      <section id="revision">
+        <h2>6. المراجعة والمؤقت</h2>
+        <h3>خطة الأسبوع</h3>
+        <p>أضف جلسات بتاريخ ووقت ومدة وموضوع. يمكن إكمال الجلسة أو إلغاؤها أو استعادتها. إكمال الجلسة يضيف دقائقها إلى سجل الدراسة.</p>
+        <h3>مؤقّت التركيز</h3>
+        <ul>
+          <li>اضبط <strong>ساعات التركيز</strong> و<strong>الدقائق الإضافية</strong> و<strong>عدد الجلسات</strong> و<strong>وقت الراحة</strong>.</li>
+          <li>الدورة تلقائية: تركيز ← راحة ← الجلسة التالية.</li>
+          <li>لا تظهر نسبة مئوية داخل الحلقة؛ يظهر العدّاد والمرحلة فقط.</li>
+          <li>أصوات التركيز: <strong>صوت المطر</strong> و<strong>نار الحطب</strong> (تُولَّد محليًا). شغّلها بالنقر.</li>
+        </ul>
+        <img class="shot" src="assets/guide-timer.jpg" alt="لقطة من مؤقت التركيز" />
+        <p class="ok">كل جلسة تركيز مكتملة تُضاف دقائقها إلى سجل الدراسة مرة واحدة. وقت الراحة لا يُحتسب.</p>
+      </section>
+
+      <section id="settings">
+        <h2>7. الإعدادات والنسخ الاحتياطي</h2>
+        <ul>
+          <li><strong>الملف الشخصي:</strong> الاسم، الشعبة، تاريخ البكالوريا، الهدف اليومي.</li>
+          <li><strong>المظهر:</strong> داكن/فاتح/النظام، تقليل الحركة، بداية الأسبوع.</li>
+          <li><strong>البيانات:</strong> تصدير نسخة JSON، استيراد نسخة، إعادة التهيئة.</li>
+        </ul>
+        <h3>النسخ الاحتياطي</h3>
+        <ol>
+          <li>الإعدادات ← «تصدير نسخة احتياطية».</li>
+          <li>احفظ ملف <code>bac-progress-hub-YYYY-MM-DD.json</code> في مكان آمن.</li>
+          <li>للاستعادة: الإعدادات ← «استيراد» ← اختر الملف.</li>
+        </ol>
+        <p class="warn">
+          البيانات في <code>localStorage</code> داخل المتصفح. مسح بيانات الموقع، أو التصفح الخاص، أو تغيير المتصفح قد يفقد الوصول إليها. صدّر نسخة دوريًا.
+        </p>
+      </section>
+
+      <section id="admin">
+        <h2>8. لوحة الإدارة</h2>
+        <ol>
+          <li>افتح <code>BAC-Progress-Hub.html#/admin</code>.</li>
+          <li>أول مرة: اختر رمزًا سريًا (4+ أحرف). لا يمكن استرجاعه.</li>
+          <li>عدّل نسخة العمل: الشعب، المواد، الوحدات، الدروس، أو استورد CSV/JSON.</li>
+          <li>راجع الأعداد والتحقّق، ثم اضغط <strong>نشر</strong>. النشر يحفظ تقدّم الطالب ويؤرشف المحذوف.</li>
+        </ol>
+        <p class="warn">قفل الإدارة محلي لتطبيق بلا خادم، وليس مصادقة خادم. احمِ جهازك وملف بياناتك.</p>
+      </section>
+
+      <section id="data">
+        <h2>9. حماية البيانات</h2>
+        <ul>
+          <li>لا يُرسل التطبيق أي بيانات إلى الإنترنت، ولا يحتوي مفاتيح API.</li>
+          <li>نفس المتصفح + نفس مسار الملف = نفس البيانات. نقل الملف إلى مسار آخر قد يفتح مساحة بيانات جديدة.</li>
+          <li>صدّر نسخة قبل تحديث التطبيق أو تغيير الجهاز.</li>
+          <li>لا تشارك نسخة بياناتك إن كانت تحتوي معلومات شخصية.</li>
+        </ul>
+      </section>
+
+      <section id="faq">
+        <h2>10. أسئلة وحلول</h2>
+        <table>
+          <tr><th>المشكلة</th><th>الحل</th></tr>
+          <tr><td>صفحة بيضاء أو لا تفتح</td><td>استخدم Chrome/Edge حديثًا، أزل حظر الملف، أو انقل المجلد لمسار محلي قصير.</td></tr>
+          <tr><td>لا يظهر تقدّمي</td><td>تأكد من نفس المتصفح والملف والمجلد، ومن عدم مسح بيانات الموقع.</td></tr>
+          <tr><td>الصوت لا يشتغل</td><td>اضغط زر الصوت بعد فتح الصفحة؛ المتصفح يمنع التشغيل التلقائي.</td></tr>
+          <tr><td>نسيت رمز الإدارة</td><td>لا يمكن استرجاعه؛ استورد نسخة احتياطية أو أعد التهيئة (تفقد الحالية).</td></tr>
+          <tr><td>فقدت البيانات</td><td>استورد آخر ملف JSON من الإعدادات.</td></tr>
+          <tr><td>أريد لغة إنجليزية</td><td>هذا الإصدار عربي RTL فقط؛ لا يوجد مبدّل لغة مدمج. يمكن تجربة ترجمة المتصفح.</td></tr>
+        </table>
+      </section>
+
+      <footer>
+        BAC Progress Hub 2027 · إصدار 2027.1 · دليل عربي · يعمل دون إنترنت<br />
+        راجع <code>README.md</code> للتفاصيل القانونية والتقنية، و<code>licenses/</code> للمكوّنات الخارجية.
+      </footer>
+    </div>
+  </body>
+</html>

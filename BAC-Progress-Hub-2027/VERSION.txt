@@ -1,0 +1,7 @@
+BAC Progress Hub 2027
+Release: 2027.1
+Build date: 2026-12-15
+Database schema: 8
+UI language: Arabic (RTL)
+Platform: portable single-file HTML (offline)
+Main file: BAC-Progress-Hub.html

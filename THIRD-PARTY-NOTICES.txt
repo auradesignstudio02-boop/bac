@@ -1,0 +1,43 @@
+BAC Progress Hub 2027 — Third-party notices
+============================================================
+
+This release bundles the following third-party components.
+Their licenses are reproduced in the /licenses folder.
+
+1. React 18
+   Copyright (c) Facebook, Inc. and its affiliates.
+   License: MIT — see licenses/React-MIT.txt
+   https://react.dev/
+
+2. React DOM 18
+   Copyright (c) Facebook, Inc. and its affiliates.
+   License: MIT — see licenses/ReactDOM-MIT.txt
+   https://react.dev/
+
+3. React Router 6
+   Copyright (c) React Training LLC 2015-2019
+   Copyright (c) Remix Software Inc. 2020-2021
+   Copyright (c) Shopify Inc. 2022-2023
+   License: MIT — see licenses/ReactRouter-MIT.txt
+   https://reactrouter.com/
+
+4. Lucide React (icons)
+   Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022
+   as part of Feather (MIT). All other copyright (c) for Lucide are held by
+   Lucide Contributors 2022.
+   License: ISC — see licenses/Lucide-ISC.txt
+   https://lucide.dev/
+
+5. Tajawal font
+   Copyright 2018 Boutros International. (http://www.boutrosfonts.com)
+   License: SIL Open Font License 1.1 — see licenses/OFL-1.1-Fonts.txt
+
+6. IBM Plex Sans Arabic font
+   Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+   License: SIL Open Font License 1.1 — see licenses/OFL-1.1-Fonts.txt
+
+The fonts and icons are embedded in BAC-Progress-Hub.html; no external
+requests are required at runtime.
+
+Build-time tools (Vite, esbuild, TypeScript, Puppeteer) are not distributed
+as part of this release and are not required to run the application.
